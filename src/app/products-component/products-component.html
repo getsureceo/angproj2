@@ -1,0 +1,8 @@
+<h3>Products List</h3> <hr/>
+<ul>
+    @for(product of products; track product.id) {
+        <li>
+            {{product.name}} - <button (click)="viewDetails(product)">View Details</button>
+        </li>
+    }
+</ul>

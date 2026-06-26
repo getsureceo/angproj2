@@ -1,0 +1,9 @@
+<h2>UsersList</h2><hr/>
+
+<ul>
+    @for(user of users; track user.id) {
+        <li>
+            {{user.name}} - <button (click)="viewDetails(user)">View Details</button>
+        </li>
+    }
+</ul>
